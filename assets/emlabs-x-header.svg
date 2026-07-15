@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500">
+  <image href="emlabs-x-header-background.png" width="1500" height="500" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="1500" height="500" fill="url(#shade)"/>
+  <defs>
+    <linearGradient id="shade" x1="0" x2="1">
+      <stop offset="0" stop-color="#050505" stop-opacity=".97"/>
+      <stop offset=".56" stop-color="#050505" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#050505" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(250 143)">
+    <path d="M0 0h220v44H52v23h140v39H52v23h168v44H0z" fill="#f5f5f5"/>
+    <text x="260" y="75" fill="#f5f5f5" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="700" letter-spacing="9">EM LABS</text>
+    <text x="264" y="126" fill="#9a9a9a" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="5">ENJOY MORNING. ENGINEER MARKETS.</text>
+  </g>
+</svg>
